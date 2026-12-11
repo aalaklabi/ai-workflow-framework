@@ -1,0 +1,8 @@
+{
+  "question": "What were monthly net sales in the Contoso sample?",
+  "metric": "net_usd",
+  "period_field": "period",
+  "unit": "USD",
+  "periods": ["2025-01", "2025-02"],
+  "source_url": "https://github.com/aalaklabi/retail-margin-analysis/blob/main/data/sales-by-month-and-channel.csv"
+}
