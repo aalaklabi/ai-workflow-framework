@@ -1,6 +1,21 @@
 # AI Workflow Framework
 
-An offline workflow for turning approved CSV evidence into a reviewed analytics briefing. It packages the business question and allowable evidence for a producer, verifies the returned claims with an independent calculation, and records a human decision for the exact reviewed revision.
+Catch unsupported numbers in AI-assisted analytics before a briefing reaches decision-makers.
+
+**Workflow** · Scope approved CSV evidence → draft claims → verify independently in SQLite → record human sign-off → release.
+
+**Example output · Verified Contoso net sales**
+
+| Month | Net sales (USD) |
+| --- | ---: |
+| Jan 2025 | 2,868,051.21 |
+| Feb 2025 | 3,462,361.51 |
+
+This excerpt comes from `python demo.py`. The report also records the data source, evidence checksum, and demonstration reviewer.
+
+## Workflow details
+
+The offline implementation packages the business question and allowable evidence for a producer, verifies the returned claims with an independent calculation, and records a human decision for the exact reviewed revision.
 
 The implementation carries forward the published workflow of giving a model bounded context and checking the result before delivery. The demo uses two months of published Contoso training aggregates from the retail portfolio. [Practical Claude AI Guide](https://aalaklabi.com/en/library/claude-ai-guide/) · [Retail data source](https://github.com/aalaklabi/retail-margin-analysis/blob/main/data/sales-by-month-and-channel.csv)
 
